@@ -10,7 +10,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-git clone https://invent.kde.org/office/marknote.git "$work/src"
+git clone https://github.com/bakamake/marknote.git "$work/src"
 src="$work/src"
 
 cp -- "$tools/quick-sharun.sh" "$work/quick-sharun"
